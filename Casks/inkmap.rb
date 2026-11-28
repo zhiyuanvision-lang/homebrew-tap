@@ -2,13 +2,13 @@ cask "inkmap" do
   arch arm: "arm64", intel: "x64"
 
   version "0.3.19"
-  sha256 arm:   "b75798812bf2047e7f64fea76b0467222bd1adc165dc3b6d05fe3f928b82fbf1",
-         intel: "da8e28d80585dfa1ecd9e75f39fdfdf4e937f02694920673bddb32d9b073e838"
+  sha256 arm:   "d8f3b59ff5fab0858a792c8f2dfd05269b54d792d11b0b0c90636374b14f23de",
+         intel: "80737bfe2f3c411848faebdfeee257d8105be41801868ab13fa96c975b423e6e"
 
   url "https://www.zhiyuanv.com/downloads/inkmap/desktop/Inkmap-latest-mac-#{arch}.dmg"
   name "Inkmap"
-  desc "Byte-preserving two-way Markdown mind map & inline Mermaid desktop app"
-  homepage "https://www.zhiyuanv.com/inkmap.html?lang=en"
+  desc "Two-way Markdown mind map, visual Mermaid flowchart & clipboard paste-image desktop app"
+  homepage "https://www.zhiyuanv.com/software.html"
 
   auto_updates true
 
