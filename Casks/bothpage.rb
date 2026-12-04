@@ -1,10 +1,10 @@
 cask "bothpage" do
-  version "0.2.1"
-  sha256 "c6da0f46c9103db2b42211885cfcad426f2860e4c5e7fa8f9388a0de9bce7f02"
+  version "0.2.2"
+  sha256 "6e5ce78afcf433b2f24c7363422c98a592ca0f3fcee4d30830a55e1572c22455"
 
   url "https://www.zhiyuanv.com/downloads/bothpage/desktop/Bothpage-latest-mac-arm64.dmg"
   name "Bothpage"
-  desc "Concise Markdown + Git notes, hybrid semantic recall & two-way Mind Map for AI coding agents"
+  desc "Local Markdown + Git notes co-maintained by developers, ML researchers & AI agents"
   homepage "https://bothpage.zhiyuanv.com"
 
   depends_on macos: ">= :monterey"
