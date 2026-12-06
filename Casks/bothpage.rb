@@ -1,6 +1,6 @@
 cask "bothpage" do
-  version "0.2.3"
-  sha256 "4d3b62353f777ea9761f5b6f9424acebfcf0111e89dfa4240a87cd8886406049"
+  version "0.2.4"
+  sha256 "f4349d1c4707cc87fd7c250e6ced901447835898f89b30d6bc0a5854ca79d1dc"
 
   url "https://www.zhiyuanv.com/downloads/bothpage/desktop/Bothpage-latest-mac-arm64.dmg"
   name "Bothpage"
