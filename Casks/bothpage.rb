@@ -1,16 +1,16 @@
 cask "bothpage" do
-  version "0.2.4"
-  sha256 "f4349d1c4707cc87fd7c250e6ced901447835898f89b30d6bc0a5854ca79d1dc"
+  version "0.3.3"
+  sha256 "98e43425837e1670ccbe001ce9a615bfdf0323b58b37c614f2dd9239696654c9"
 
-  url "https://www.zhiyuanv.com/downloads/bothpage/desktop/Bothpage-latest-mac-arm64.dmg"
-  name "Bothpage"
-  desc "Local Markdown + Git notes co-maintained by developers, ML researchers & AI agents"
+  url "https://www.zhiyuanv.com/downloads/bothpage/desktop/NoteButler-#{version}-mac-arm64.dmg"
+  name "NoteButler"
+  desc "AI note butler: local Markdown + Git notes, plans & agent memory"
   homepage "https://www.zhiyuanv.com/bothpage.html"
 
   depends_on macos: ">= :monterey"
   depends_on arch: :arm64
 
-  app "Bothpage.app"
+  app "NoteButler.app"
 
   zap trash: [
     "~/.bothpage",
